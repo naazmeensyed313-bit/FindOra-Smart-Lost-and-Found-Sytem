@@ -4,7 +4,7 @@ FindOra is a professional college lost and found management system built with St
 
 ## Key Features
 
-## LIVE LINK : https://findora-lizp7o4xs4bbryck5imyaz.streamlit.app/
+## LIVE LINK : https://findora-smart-lost-and-found-sytem-8ffcqof8fdbvedeizv6dn7.streamlit.app/
 
 ### Core Functionality
 
